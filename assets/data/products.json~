@@ -1,0 +1,92 @@
+{
+  "categories": [
+    {
+      "id": "all",
+      "name": "All",
+      "icon": "grid_view_rounded"
+    },
+    {
+      "id": "handicraft",
+      "name": "Handicraft",
+      "icon": "brush"
+    },
+    {
+      "id": "keychain",
+      "name": "Keychain",
+      "icon": "key"
+    },
+    {
+      "id": "magnet",
+      "name": "Magnet",
+      "icon": "attractions"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "mangkok",
+      "category": "Handicraft",
+      "price": 45.99,
+      "imageUrl": "assets/images/mask1.jpg",
+      "rating": 4.8,
+      "type": "Wall decoration",
+      "description": "Hand-carved wooden mask with intricate patterns and intricate patterns",
+      "isFavorite": false
+    },
+    {
+      "id": "2",
+      "name": "City Landmark Magnet",
+      "category": "Magnet",
+      "price": 5.99,
+      "imageUrl": "assets/images/magnet1.jpg",
+      "rating": 4.5,
+      "type": "Fridge magnet",
+      "description": "Decorative magnet featuring famous city landmarks",
+      "isFavorite": false
+    },
+    {
+      "id": "3",
+      "name": "Handwoven Bracelet",
+      "category": "Handicraft",
+      "price": 12.99,
+      "imageUrl": "assets/images/bracelet1.jpg",
+      "rating": 4.7,
+      "type": "Accessories",
+      "description": "Traditional handwoven bracelet with unique patterns",
+      "isFavorite": false
+    },
+    {
+      "id": "4",
+      "name": "Local Monument Keychain",
+      "category": "Keychain",
+      "price": 4.99,
+      "imageUrl": "assets/images/keychain1.jpg",
+      "rating": 4.6,
+      "type": "Keychain",
+      "description": "Metal keychain featuring local monument design",
+      "isFavorite": false
+    },
+    {
+      "id": "4",
+      "name": "Local Monument Keychain",
+      "category": "Keychain",
+      "price": 4.99,
+      "imageUrl": "assets/images/keychain1.jpg",
+      "rating": 4.6,
+      "type": "Keychain",
+      "description": "Metal keychain featuring local monument design",
+      "isFavorite": false
+    },
+    {
+      "id": "4",
+      "name": "Local Monument Keychain",
+      "category": "Keychain",
+      "price": 4.99,
+      "imageUrl": "assets/images/keychain1.jpg",
+      "rating": 4.6,
+      "type": "Keychain",
+      "description": "Metal keychain featuring local monument design",
+      "isFavorite": false
+    }
+  ]
+}

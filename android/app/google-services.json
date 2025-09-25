@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "821548237591",
+    "project_id": "sovenia-caec0",
+    "storage_bucket": "sovenia-caec0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:821548237591:android:3a886d1013f557451f6d52",
+        "android_client_info": {
+          "package_name": "com.example.tokosovenir"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmR3EiHK7rCDD9UXJwvfS3ILG2xkK19j4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,23 @@
+
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Modern Light Clothes",
+      "category": "T-Shirt",
+      "price": 212.99,
+      "imageUrl": "assets/images/tshirt1.jpg",
+      "rating": 5.0,
+      "type": "T-shirt"
+    },
+    {
+      "id": "2",
+      "name": "Light Dress Bless",
+      "category": "Dress",
+      "price": 162.99,
+      "imageUrl": "assets/images/dress1.jpg",
+      "rating": 5.0,
+      "type": "Dress modern"
+    }
+  ]
+}

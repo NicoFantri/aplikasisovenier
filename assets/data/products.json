@@ -1,0 +1,141 @@
+{
+  "categories": [
+    {
+      "id": "all",
+      "name": "All",
+      "icon": "restaurant"
+    },
+    {
+      "id": "main_dish",
+      "name": "Main Dish",
+      "icon": "lunch_dining"
+    },
+    {
+      "id": "rice_dish",
+      "name": "Rice Dish",
+      "icon": "rice_bowl"
+    },
+    {
+      "id": "traditional",
+      "name": "Traditional",
+      "icon": "local_dining"
+    },
+    {
+      "id": "grilled",
+      "name": "Grilled",
+      "icon": "outdoor_grill"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Pecel",
+      "category": "Traditional",
+      "price": 15000,
+      "imageUrl": "assets/images/pecel.jpg",
+      "rating": 4.8,
+      "type": "Vegetable salad",
+      "description": "Traditional Javanese salad with mixed vegetables, bean sprouts, and peanut sauce",
+      "isFavorite": false
+    },
+    {
+      "id": "2",
+      "name": "Rawon",
+      "category": "Main Dish",
+      "price": 25000,
+      "imageUrl": "assets/images/rawon.jpg",
+      "rating": 4.9,
+      "type": "Beef soup",
+      "description": "East Javanese black beef soup with keluak nuts, served with rice and bean sprouts",
+      "isFavorite": false
+    },
+    {
+      "id": "3",
+      "name": "Nasi Campur",
+      "category": "Rice Dish",
+      "price": 22000,
+      "imageUrl": "assets/images/nasi_campur.jpg",
+      "rating": 4.7,
+      "type": "Mixed rice",
+      "description": "Balinese mixed rice with various side dishes, vegetables, and meat",
+      "isFavorite": false
+    },
+    {
+      "id": "4",
+      "name": "Ayam Bakar",
+      "category": "Grilled",
+      "price": 28000,
+      "imageUrl": "assets/images/ayam_bakar.jpg",
+      "rating": 4.6,
+      "type": "Grilled chicken",
+      "description": "Indonesian grilled chicken marinated in spices and served with sambal",
+      "isFavorite": false
+    },
+    {
+      "id": "5",
+      "name": "Gudeg",
+      "category": "Traditional",
+      "price": 18000,
+      "imageUrl": "assets/images/gudeg.jpg",
+      "rating": 4.8,
+      "type": "Sweet jackfruit stew",
+      "description": "Yogyakarta specialty - sweet jackfruit stew cooked in coconut milk and palm sugar",
+      "isFavorite": false
+    },
+    {
+      "id": "6",
+      "name": "Soto Ayam",
+      "category": "Main Dish",
+      "price": 20000,
+      "imageUrl": "assets/images/soto_ayam.jpg",
+      "rating": 4.7,
+      "type": "Chicken soup",
+      "description": "Indonesian chicken soup with turmeric broth, rice noodles, and herbs",
+      "isFavorite": false
+    },
+    {
+      "id": "7",
+      "name": "Nasi Gudeg",
+      "category": "Rice Dish",
+      "price": 23000,
+      "imageUrl": "assets/images/nasi_gudeg.jpg",
+      "rating": 4.8,
+      "type": "Gudeg rice set",
+      "description": "Complete gudeg meal with rice, chicken, egg, and krecek (beef skin)",
+      "isFavorite": false
+    },
+    {
+      "id": "8",
+      "name": "Ikan Bakar",
+      "category": "Grilled",
+      "price": 32000,
+      "imageUrl": "assets/images/ikan_bakar.jpg",
+      "rating": 4.5,
+      "type": "Grilled fish",
+      "description": "Grilled fish with Indonesian spices, served with steamed rice and sambal",
+      "isFavorite": false
+    },
+    {
+      "id": "9",
+      "name": "Gado-gado",
+      "category": "Traditional",
+      "price": 17000,
+      "imageUrl": "assets/images/gado_gado.jpg",
+      "rating": 4.6,
+      "type": "Mixed vegetables",
+      "description": "Indonesian salad with mixed vegetables, tofu, tempeh, and peanut sauce",
+      "isFavorite": false
+    },
+    {
+      "id": "10",
+      "name": "Nasi Liwet",
+      "category": "Rice Dish",
+      "price": 19000,
+      "imageUrl": "assets/images/nasi_liwet.jpg",
+      "rating": 4.7,
+      "type": "Coconut rice",
+      "description": "Javanese coconut rice cooked with spices and served with side dishes",
+      "isFavorite": false
+    }
+  ]
+}
